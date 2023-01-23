@@ -1,15 +1,15 @@
 Welcome to the Kafka wiki!
 
-##Kafka key terminologies
+# Kafka key terminologies
 
-#Kafka cluster
+## Kafka cluster
 
-#Kafka broker
+## Kafka broker
 
-#Kafka topic
+## Kafka topic
 
-#Kafka producer
+## Kafka producer
 
-#Kafka consumer
+## Kafka consumer
 
 
