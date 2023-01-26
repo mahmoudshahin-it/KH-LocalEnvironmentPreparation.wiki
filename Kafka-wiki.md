@@ -36,6 +36,10 @@ Topics should have replication factors (preferably, 3+). This way if the broker 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
 message it wants and still have no clue about if anyone is subscribed.  
+Producers can choose to receive acknowledgement of data writes (to get a confirmation from Kafka broker):
+* acks=0: Producer won't wait for acknowledgement (possible data loss).
+* acks=1: Producer will wait for leader acknowledgement (limited data loss).
+* acks=all: Leader + replicas acknowledgement (no data loss). 
 
 ## Kafka consumer
 Consumers pull records off a Kafka topic.  
