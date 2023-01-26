@@ -35,7 +35,8 @@ Kafka was designed to have multiple consumers. What that means is that one appli
 
 `Note: Both producer & consumer are completely decoupled.  `
 
-## Zookeeper
+## Zookeeper  
+Helps maintaining the Kafka cluster. Removed for the recent versions. Details to be added later.  
 
 
 ## Notes
