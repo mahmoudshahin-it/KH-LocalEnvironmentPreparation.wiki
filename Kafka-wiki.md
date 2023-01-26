@@ -31,6 +31,7 @@ Kafka topics are immutable, once data is written to a partition, it cannot be ch
 Data in kept only for a limited time (default one week - configurable).  
 Order is guaranteed only within a partition (not across partitions.  
 Data is assigned randomly to a partition unless key is provided.  
+Topics should have replication factors (preferably, 3+). This way if the broker is down, another broker can serve the data.    
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
@@ -41,6 +42,14 @@ Consumers pull records off a Kafka topic.
 Kafka was designed to have multiple consumers. What that means is that one application reading a message from the message broker doesn’t remove it from other applications that might want to consume it as well.  
 
 `Note: Both producer & consumer are completely decoupled.  `
+
+
+Notes:
+* Only one broker can be a leader for a given partition.
+* Producers can only send data to the broker that is leader of a partition. Kafka producers can only write to leader broker for a partition.
+* Consumers by default will read from the leader broker for a partition.
+* Each partition has one leader and multiple ISR (in-sync replica).
+
 
 ## Zookeeper  
 Helps maintaining the Kafka cluster.  
