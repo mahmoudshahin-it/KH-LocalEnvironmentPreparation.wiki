@@ -47,7 +47,7 @@ Kafka was designed to have multiple consumers. What that means is that one appli
 Notes:
 * Only one broker can be a leader for a given partition.
 * Producers can only send data to the broker that is leader of a partition. Kafka producers can only write to leader broker for a partition.
-* Consumers by default will read from the leader broker for a partition.
+* Consumers by default will read from the leader broker for a partition. They can be configured to read from the closest replica.  
 * Each partition has one leader and multiple ISR (in-sync replica).
 
 
