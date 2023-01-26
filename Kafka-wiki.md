@@ -27,7 +27,8 @@ Records published to the cluster stay in the cluster until a configurable retent
 Topics consist of partitions.  
 Kafka topics are immutable, once data is written to a partition, it cannot be changed.  
 Data in kept only for a limited time (default one week - configurable).  
-Order is guaranteed only within a partition (not across partitions.
+Order is guaranteed only within a partition (not across partitions.  
+Data is assigned randomly to a partition unless key is provided.  
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
