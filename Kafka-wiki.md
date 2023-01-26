@@ -25,8 +25,9 @@ Records published to the cluster stay in the cluster until a configurable retent
 Producers push data to Kafka topics within the broker.
 
 ## Kafka consumer
-Consumers pull records off a Kafka topic.
+Consumers pull records off a Kafka topic.  
 
+Note: Both producer & consumer are completely decoupled.  
 
 ## Zookeeper
 
