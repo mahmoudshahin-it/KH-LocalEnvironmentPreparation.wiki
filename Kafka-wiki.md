@@ -65,7 +65,9 @@ It is a distributed store that provides discovery, configuration, and synchronis
 Zookeeper does the following:
 * Manages brokers (keeps a list of them).
 * Perfroms leader election for partitions.
-Kafka 2.x cannot work without Zookeeper.   
+Kafka 2.x cannot work without Zookeeper.  
+  
+   
 Recent versions 3.x can work without Zookeeper. Zookeeper replaced with Kafka Raft (KRaft). Details to be added later.  
 Kafka 4.x won't have Zookeeper anymore.
 
