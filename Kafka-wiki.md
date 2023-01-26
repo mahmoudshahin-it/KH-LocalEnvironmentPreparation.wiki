@@ -18,7 +18,9 @@ A Kafka cluster is a system that consists of several Brokers, Topics, and Partit
 ## Kafka broker  
 Brokers can be thought of as the server side of Kafka.
 Kafka brokers are stateless. One Kafka broker instance can handle hundreds of thousands of reads and writes per second and each broker can handle TB of messages without performance impact.
-Kafka cluster typically consists of multiple brokers to maintain load balance.
+Kafka cluster typically consists of multiple brokers to maintain load balance.  
+Each Kafka broker is also called a "bootstrap server".   
+Each broker knows about all brokers, topics and partitions.  
 
 ## Kafka topic
 A Topic is a category/feed name to which records are stored and published.
