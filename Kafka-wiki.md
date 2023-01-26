@@ -32,6 +32,7 @@ Data in kept only for a limited time (default one week - configurable).
 Order is guaranteed only within a partition (not across partitions.  
 Data is assigned randomly to a partition unless key is provided.  
 Topics should have replication factors (preferably, 3+). This way if the broker is down, another broker can serve the data.    
+A topic is split into multiple partitions.  
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
