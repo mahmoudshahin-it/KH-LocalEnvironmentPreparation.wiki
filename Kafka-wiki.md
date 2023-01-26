@@ -28,6 +28,7 @@ message it wants and still have no clue about if anyone is subscribed.
 
 ## Kafka consumer
 Consumers pull records off a Kafka topic.  
+Kafka was designed to have multiple consumers. What that means is that one application reading a message from the message broker doesn’t remove it from other applications that might want to consume it as well.  
 
 `Note: Both producer & consumer are completely decoupled.  `
 
