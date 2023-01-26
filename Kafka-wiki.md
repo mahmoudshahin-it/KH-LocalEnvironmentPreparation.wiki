@@ -15,8 +15,9 @@ Microservices used to talk to each other with APIs like REST, but they can lever
 ## Kafka cluster
 A Kafka cluster is a system that consists of several Brokers, Topics, and Partitions.
 
-## Kafka broker
-Kafka brokers are stateless. One Kafka broker instance can handle hundreds of thousands of reads and writes per second and each bro-ker can handle TB of messages without performance impact.
+## Kafka broker  
+Brokers can be thought of as the server side of Kafka.
+Kafka brokers are stateless. One Kafka broker instance can handle hundreds of thousands of reads and writes per second and each broker can handle TB of messages without performance impact.
 Kafka cluster typically consists of multiple brokers to maintain load balance.
 
 ## Kafka topic
