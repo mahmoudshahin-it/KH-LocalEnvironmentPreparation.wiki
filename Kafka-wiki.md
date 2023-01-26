@@ -9,6 +9,8 @@ Kafka is a high-performance distributed streaming platform. It has three main ca
 
 Kafka acts like a middleman for data coming into the system (from producers) and out of the system (for consumers or end users).  
 
+Microservices used to talk to each other with APIs like REST, but they can leverage Kafka to communicate between asynchronous services with events. Microservices can use Kafka as the interface for their interactions rather than specific API calls.  
+
 
 ## Kafka cluster
 A Kafka cluster is a system that consists of several Brokers, Topics, and Partitions.
