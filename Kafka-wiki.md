@@ -27,7 +27,7 @@ Producers push data to Kafka topics within the broker.
 ## Kafka consumer
 Consumers pull records off a Kafka topic.  
 
-Note: Both producer & consumer are completely decoupled.  
+`Note: Both producer & consumer are completely decoupled.  `
 
 ## Zookeeper
 
