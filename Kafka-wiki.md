@@ -33,6 +33,9 @@ Order is guaranteed only within a partition (not across partitions.
 Data is assigned randomly to a partition unless key is provided.  
 Topics should have replication factors (preferably, 3+). This way if the broker is down, another broker can serve the data.    
 A topic is split into multiple partitions.  
+All of the records belonging to a particular topic are divided and stored in partitions.  
+Kafka distributes the partitions of a particular topic across multiple brokers. 
+Kafka also replicates partitions and spreads the replicas across the cluster.  This provides robust fault tolerance; if one broker fails other brokers can take over and pick up where the failed machine left off.
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
