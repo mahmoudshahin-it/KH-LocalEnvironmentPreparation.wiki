@@ -26,7 +26,8 @@ Producer applications write data to topics and consumer applications read from t
 Records published to the cluster stay in the cluster until a configurable retention period has passed by.  
 Topics consist of partitions.  
 Kafka topics are immutable, once data is written to a partition, it cannot be changed.  
-Data in kept only for a limited time (default one week - configurable)
+Data in kept only for a limited time (default one week - configurable).  
+Order is guaranteed only within a partition (not across partitions.
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
