@@ -8,6 +8,8 @@ Kafka is a distributed streaming platform. It has three main capabilities:
 * Storing records with fault tolerance  
 * Processing streams as they occur  
 
+Kafka acts like a middleman for data coming into the system (from producers) and out of the system (for consumers or end users).  
+
 
 ## Kafka cluster
 A Kafka cluster is a system that consists of several Brokers, Topics, and Partitions.
@@ -22,7 +24,8 @@ Producer applications write data to topics and consumer applications read from t
 Records published to the cluster stay in the cluster until a configurable retention period has passed by.
 
 ## Kafka producer
-Producers push data to Kafka topics within the broker.
+Producers push data to Kafka topics within the broker. The producer can send whatever
+message it wants and still have no clue about if anyone is subscribed.  
 
 ## Kafka consumer
 Consumers pull records off a Kafka topic.  
