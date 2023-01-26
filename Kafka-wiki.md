@@ -25,6 +25,8 @@ A Topic is a category/feed name to which records are stored and published.
 Producer applications write data to topics and consumer applications read from topics.
 Records published to the cluster stay in the cluster until a configurable retention period has passed by.  
 Topics consist of partitions.  
+Kafka topics are immutable, once data is written to a partition, it cannot be changed.  
+Data in kept only for a limited time (default one week - configurable)
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
@@ -37,7 +39,9 @@ Kafka was designed to have multiple consumers. What that means is that one appli
 `Note: Both producer & consumer are completely decoupled.  `
 
 ## Zookeeper  
-Helps maintaining the Kafka cluster. Removed for the recent versions. Details to be added later.  
+Helps maintaining the Kafka cluster.  
+It is a distributed store that provides discovery, configuration, and synchronisation services in highly available way.  
+Replaced for the recent versions with Kafka Raft (KRaft). Details to be added later.  
 
 
 ## Notes
