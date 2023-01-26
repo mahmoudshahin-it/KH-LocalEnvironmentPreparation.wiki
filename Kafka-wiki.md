@@ -23,7 +23,8 @@ Kafka cluster typically consists of multiple brokers to maintain load balance.
 ## Kafka topic
 A Topic is a category/feed name to which records are stored and published.
 Producer applications write data to topics and consumer applications read from topics.
-Records published to the cluster stay in the cluster until a configurable retention period has passed by.
+Records published to the cluster stay in the cluster until a configurable retention period has passed by.  
+Topics consist of partitions.  
 
 ## Kafka producer
 Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
