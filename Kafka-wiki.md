@@ -4,9 +4,9 @@ Welcome to the Kafka wiki!
 
 ## Kafka overview
 Kafka is a distributed streaming platform. It has three main capabilities:
-*  Reading and writing records like a message queue  
-*  Storing records with fault tolerance  
-*  Processing streams as they occur  
+* Reading and writing records like a message queue  
+* Storing records with fault tolerance  
+* Processing streams as they occur  
 
 
 ## Kafka cluster
