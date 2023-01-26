@@ -26,7 +26,7 @@ Producer applications write data to topics and consumer applications read from t
 Records published to the cluster stay in the cluster until a configurable retention period has passed by.
 
 ## Kafka producer
-Producers push data to Kafka topics within the broker. The producer can send whatever
+Producers push data to Kafka topics within the broker (source of data/message being sent to Kafka). The producer can send whatever
 message it wants and still have no clue about if anyone is subscribed.  
 
 ## Kafka consumer
