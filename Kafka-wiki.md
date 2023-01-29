@@ -23,6 +23,7 @@ Each Kafka broker is also called a "bootstrap server".
 Each broker knows about all brokers, topics and partitions.  
 
 ## Kafka topic
+A topic is a stream of related messages in Kafka.  
 A Topic is a category/feed name to which records are stored and published.
 Producer applications write data to topics and consumer applications read from topics.
 Records published to the cluster stay in the cluster until a configurable retention period has passed by.  
