@@ -50,10 +50,14 @@ Producers can choose to receive acknowledgement of data writes (to get a confirm
 Consumers pull records off a Kafka topic.  
 Kafka was designed to have multiple consumers. What that means is that one application reading a message from the message broker doesn’t remove it from other applications that might want to consume it as well.  
 
+Consumer offset:
+* Keeps track of the last message read.
+* It has the last offset read by consumer
+
 `Note: Both producer & consumer are completely decoupled.  `
 
 
-Notes:
+## Notes:
 * Only one broker can be a leader for a given partition.
 * Producers can only send data to the broker that is leader of a partition. Kafka producers can only write to leader broker for a partition.
 * Consumers by default will read from the leader broker for a partition. They can be configured to read from the closest replica.  
