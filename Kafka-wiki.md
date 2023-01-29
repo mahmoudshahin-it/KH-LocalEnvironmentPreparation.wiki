@@ -64,7 +64,9 @@ Helps maintaining the Kafka cluster.
 It is a distributed store that provides discovery, configuration, and synchronisation services in highly available way.  
 Zookeeper does the following:
 * Manages brokers (keeps a list of them).
-* Perfroms leader election for partitions.
+* Failover detection & recovery.  
+* Performs leader election for partitions.
+* Store Access Control List (ACL) & secrets.
 Kafka 2.x cannot work without Zookeeper.  
   
    
