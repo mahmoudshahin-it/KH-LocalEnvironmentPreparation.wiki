@@ -56,7 +56,9 @@ Data is read in order for each partition.
 
 Consumer offset: How consumer knows where to read from (Kafka stores offsets not the consumers. the offset commit lives in a Kafka topic named __Consumer_offsets).
 * Keeps track of the last message read.
-* It has the last offset read by consumer
+* It has the last offset read by consumer.  
+When consumer processes/ read data from Kafka, it should be committing the offsets.  
+If a consumer dies, it will be able to read back from where it left off (because of maintaining the consumer offset).  
 
 `Note: Both producer & consumer are completely decoupled.  `
 
