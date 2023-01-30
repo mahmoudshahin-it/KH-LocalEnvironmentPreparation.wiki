@@ -73,6 +73,7 @@ Number of consumers in a group shall not exceed number of partitions to avoid ha
 * Producers can only send data to the broker that is leader of a partition. Kafka producers can only write to leader broker for a partition.
 * Consumers by default will read from the leader broker for a partition. They can be configured to read from the closest replica.  
 * Each partition has one leader and multiple ISR (in-sync replica).
+* In Kafka, the ordering is guaranteed for all messages in one Partition.
 
 
 ## Zookeeper  
