@@ -74,6 +74,9 @@ Number of consumers in a group shall not exceed number of partitions to avoid ha
 * Consumers by default will read from the leader broker for a partition. They can be configured to read from the closest replica.  
 * Each partition has one leader and multiple ISR (in-sync replica).
 * In Kafka, the ordering is guaranteed for all messages in one Partition.
+  
+In order to have the messages/events in the same partition, it is required to assign a special key to the message. Kafka distributes them according to key hash: hashCode(key) % N; where N — is a count of partitions.
+This means if we assign the same key for all events like ORDER_CREATE, ORDER_MODIFY, and ORDER_CANCEL, all of them will be sent to one partition and all of them will be sent in the same order.   
 
 
 ## Zookeeper  
