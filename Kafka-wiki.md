@@ -54,7 +54,7 @@ consumer shall give the topic name and specify one broker to connect to & Kafka 
 Data is read in order for each partition.   
 
 
-Consumer offset:
+Consumer offset: How consumer knows where to read from (Kafka stores offsets not the consumers).
 * Keeps track of the last message read.
 * It has the last offset read by consumer
 
@@ -63,6 +63,7 @@ Consumer offset:
 ## Kafka consumer group 
 A consumer group is a set of consumers which cooperate to consume data from some topics. The partitions of all the topics are divided among the consumers in the group. As new group members arrive and old members leave, the partitions are re-assigned so that each member receives a proportional share of the partitions. This is known as rebalancing the group.  
 Each consumer within a group will read from exclusive partition. They cannot read from the same partition.  
+Number of consumers in a group shall not exceed number of partitions to avoid having idle consumers.  
 
 
 ## Notes
