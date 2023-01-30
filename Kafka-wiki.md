@@ -59,6 +59,7 @@ Consumer offset: How consumer knows where to read from (Kafka stores offsets not
 * It has the last offset read by consumer.  
 When consumer processes/ read data from Kafka, it should be committing the offsets.  
 If a consumer dies, it will be able to read back from where it left off (because of maintaining the consumer offset).  
+  All messages behind offset are considered as handled and will not delivered anymore to the particular consumer group.
 
 `Note: Both producer & consumer are completely decoupled.  `
 
