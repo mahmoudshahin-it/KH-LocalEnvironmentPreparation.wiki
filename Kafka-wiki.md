@@ -56,6 +56,8 @@ Consumer offset:
 
 `Note: Both producer & consumer are completely decoupled.  `
 
+## Kafka consumer group 
+A consumer group is a set of consumers which cooperate to consume data from some topics. The partitions of all the topics are divided among the consumers in the group. As new group members arrive and old members leave, the partitions are re-assigned so that each member receives a proportional share of the partitions. This is known as rebalancing the group.
 
 ## Notes:
 * Only one broker can be a leader for a given partition.
